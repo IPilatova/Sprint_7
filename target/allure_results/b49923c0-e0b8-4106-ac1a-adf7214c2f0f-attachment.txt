@@ -1,0 +1,47 @@
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier
+        METHOD: POST
+        JSON: {"login": "gennadi_90", "password": "88!KQThx$c", "firstName": "\u041c\u0430\u0440\u0438\u044f"}
+
+    RESPONSE:
+        STATUS_CODE: 201
+        CONTENT: b'{"ok":true}'
+        JSON: {'ok': True}
+        TEXT: {"ok":true}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier
+        METHOD: POST
+        JSON: {"login": "gennadi_90", "password": "88!KQThx$c", "firstName": "\u041c\u0430\u0440\u0438\u044f"}
+
+    RESPONSE:
+        STATUS_CODE: 409
+        CONTENT: b'{"code":409,"message":"\xd0\xad\xd1\x82\xd0\xbe\xd1\x82 \xd0\xbb\xd0\xbe\xd0\xb3\xd0\xb8\xd0\xbd \xd1\x83\xd0\xb6\xd0\xb5 \xd0\xb8\xd1\x81\xd0\xbf\xd0\xbe\xd0\xbb\xd1\x8c\xd0\xb7\xd1\x83\xd0\xb5\xd1\x82\xd1\x81\xd1\x8f. \xd0\x9f\xd0\xbe\xd0\xbf\xd1\x80\xd0\xbe\xd0\xb1\xd1\x83\xd0\xb9\xd1\x82\xd0\xb5 \xd0\xb4\xd1\x80\xd1\x83\xd0\xb3\xd0\xbe\xd0\xb9."}'
+        JSON: {'code': 409, 'message': 'Этот логин уже используется. Попробуйте другой.'}
+        TEXT: {"code":409,"message":"Этот логин уже используется. Попробуйте другой."}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier/login
+        METHOD: POST
+        JSON: {"login": "gennadi_90", "password": "88!KQThx$c"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"id":606104}'
+        JSON: {'id': 606104}
+        TEXT: {"id":606104}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier/606104
+        METHOD: DELETE
+    
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"ok":true}'
+        JSON: {'ok': True}
+        TEXT: {"ok":true}
+    

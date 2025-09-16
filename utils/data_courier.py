@@ -1,0 +1,3 @@
+INVALID_COURIER = {
+    "id": 9999999
+}

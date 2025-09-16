@@ -1,0 +1,25 @@
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier
+        METHOD: POST
+        JSON: {"login": "lobanovdenis", "password": "_8QPqiCsI+", "firstName": "\u0415\u0432\u0441\u0442\u0438\u0433\u043d\u0435\u0439"}
+
+    RESPONSE:
+        STATUS_CODE: 201
+        CONTENT: b'{"ok":true}'
+        JSON: {'ok': True}
+        TEXT: {"ok":true}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier/login
+        METHOD: POST
+        JSON: {"login": "123456", "password": "_8QPqiCsI+"}
+
+    RESPONSE:
+        STATUS_CODE: 404
+        CONTENT: b'{"code":404,"message":"\xd0\xa3\xd1\x87\xd0\xb5\xd1\x82\xd0\xbd\xd0\xb0\xd1\x8f \xd0\xb7\xd0\xb0\xd0\xbf\xd0\xb8\xd1\x81\xd1\x8c \xd0\xbd\xd0\xb5 \xd0\xbd\xd0\xb0\xd0\xb9\xd0\xb4\xd0\xb5\xd0\xbd\xd0\xb0"}'
+        JSON: {'code': 404, 'message': 'Учетная запись не найдена'}
+        TEXT: {"code":404,"message":"Учетная запись не найдена"}
+    
+Ошибка при очистке тестовых данных после теста: 'id'

@@ -1,0 +1,11 @@
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier/9999999
+        METHOD: DELETE
+    
+    RESPONSE:
+        STATUS_CODE: 404
+        CONTENT: b'{"code":404,"message":"\xd0\x9a\xd1\x83\xd1\x80\xd1\x8c\xd0\xb5\xd1\x80\xd0\xb0 \xd1\x81 \xd1\x82\xd0\xb0\xd0\xba\xd0\xb8\xd0\xbc id \xd0\xbd\xd0\xb5\xd1\x82."}'
+        JSON: {'code': 404, 'message': 'Курьера с таким id нет.'}
+        TEXT: {"code":404,"message":"Курьера с таким id нет."}
+    
