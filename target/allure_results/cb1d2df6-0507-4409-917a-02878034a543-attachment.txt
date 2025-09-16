@@ -1,0 +1,46 @@
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier
+        METHOD: POST
+        JSON: {"login": "viktorin_1975", "password": "XWpGci4x!5", "firstName": "\u0412\u0430\u0440\u043b\u0430\u0430\u043c"}
+
+    RESPONSE:
+        STATUS_CODE: 201
+        CONTENT: b'{"ok":true}'
+        JSON: {'ok': True}
+        TEXT: {"ok":true}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier/login
+        METHOD: POST
+        JSON: {"login": "viktorin_1975", "password": "XWpGci4x!5"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"id":606108}'
+        JSON: {'id': 606108}
+        TEXT: {"id":606108}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/orders?courierId=606108
+        METHOD: GET
+    
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"orders":[],"pageInfo":{"page":0,"total":0,"limit":30},"availableStations":[]}'
+        JSON: {'orders': [], 'pageInfo': {'page': 0, 'total': 0, 'limit': 30}, 'availableStations': []}
+        TEXT: {"orders":[],"pageInfo":{"page":0,"total":0,"limit":30},"availableStations":[]}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier/606108
+        METHOD: DELETE
+    
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"ok":true}'
+        JSON: {'ok': True}
+        TEXT: {"ok":true}
+    

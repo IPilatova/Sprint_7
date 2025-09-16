@@ -1,0 +1,11 @@
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier/
+        METHOD: DELETE
+    
+    RESPONSE:
+        STATUS_CODE: 404
+        CONTENT: b'{"code":404,"message":"Not Found."}'
+        JSON: {'code': 404, 'message': 'Not Found.'}
+        TEXT: {"code":404,"message":"Not Found."}
+    

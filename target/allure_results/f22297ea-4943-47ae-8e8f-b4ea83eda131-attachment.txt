@@ -1,0 +1,46 @@
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier
+        METHOD: POST
+        JSON: {"login": "nkrjukova", "password": "m)IX8J2EZl", "firstName": "\u0412\u0438\u0441\u0441\u0430\u0440\u0438\u043e\u043d"}
+
+    RESPONSE:
+        STATUS_CODE: 201
+        CONTENT: b'{"ok":true}'
+        JSON: {'ok': True}
+        TEXT: {"ok":true}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier/login
+        METHOD: POST
+        JSON: {"login": "nkrjukova", "password": "m)IX8J2EZl"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"id":606101}'
+        JSON: {'id': 606101}
+        TEXT: {"id":606101}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/orders/accept/?courierId=606101
+        METHOD: PUT
+    
+    RESPONSE:
+        STATUS_CODE: 404
+        CONTENT: b'{"code":404,"message":"Not Found."}'
+        JSON: {'code': 404, 'message': 'Not Found.'}
+        TEXT: {"code":404,"message":"Not Found."}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier/606101
+        METHOD: DELETE
+    
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"ok":true}'
+        JSON: {'ok': True}
+        TEXT: {"ok":true}
+    

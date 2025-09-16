@@ -1,0 +1,24 @@
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier
+        METHOD: POST
+        JSON: {"login": "olga_24", "password": "$Uw(a#J*7z", "firstName": "\u0415\u0432\u0433\u0435\u043d\u0438\u044f"}
+
+    RESPONSE:
+        STATUS_CODE: 201
+        CONTENT: b'{"ok":true}'
+        JSON: {'ok': True}
+        TEXT: {"ok":true}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier/login
+        METHOD: POST
+        JSON: {"login": "olga_24"}
+
+    RESPONSE:
+        STATUS_CODE: 504
+        CONTENT: b'Service unavailable'
+        JSON: None
+        TEXT: Service unavailable
+    

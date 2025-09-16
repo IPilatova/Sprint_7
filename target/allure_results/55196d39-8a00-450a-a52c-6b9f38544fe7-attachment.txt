@@ -1,0 +1,13 @@
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier
+        METHOD: POST
+        JSON: {"password": "!WDTULeAj4", "firstName": "\u0410\u0440\u0442\u0435\u043c"}
+
+    RESPONSE:
+        STATUS_CODE: 400
+        CONTENT: b'{"code":400,"message":"\xd0\x9d\xd0\xb5\xd0\xb4\xd0\xbe\xd1\x81\xd1\x82\xd0\xb0\xd1\x82\xd0\xbe\xd1\x87\xd0\xbd\xd0\xbe \xd0\xb4\xd0\xb0\xd0\xbd\xd0\xbd\xd1\x8b\xd1\x85 \xd0\xb4\xd0\xbb\xd1\x8f \xd1\x81\xd0\xbe\xd0\xb7\xd0\xb4\xd0\xb0\xd0\xbd\xd0\xb8\xd1\x8f \xd1\x83\xd1\x87\xd0\xb5\xd1\x82\xd0\xbd\xd0\xbe\xd0\xb9 \xd0\xb7\xd0\xb0\xd0\xbf\xd0\xb8\xd1\x81\xd0\xb8"}'
+        JSON: {'code': 400, 'message': 'Недостаточно данных для создания учетной записи'}
+        TEXT: {"code":400,"message":"Недостаточно данных для создания учетной записи"}
+    
+Ошибка при очистке тестовых данных после теста: 'login'

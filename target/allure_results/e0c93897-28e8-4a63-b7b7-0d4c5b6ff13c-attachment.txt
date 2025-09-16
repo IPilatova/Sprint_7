@@ -1,0 +1,11 @@
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/orders?courierId=9999999
+        METHOD: GET
+    
+    RESPONSE:
+        STATUS_CODE: 404
+        CONTENT: b'{"code":404,"message":"\xd0\x9a\xd1\x83\xd1\x80\xd1\x8c\xd0\xb5\xd1\x80 \xd1\x81 \xd0\xb8\xd0\xb4\xd0\xb5\xd0\xbd\xd1\x82\xd0\xb8\xd1\x84\xd0\xb8\xd0\xba\xd0\xb0\xd1\x82\xd0\xbe\xd1\x80\xd0\xbe\xd0\xbc 9999999 \xd0\xbd\xd0\xb5 \xd0\xbd\xd0\xb0\xd0\xb9\xd0\xb4\xd0\xb5\xd0\xbd"}'
+        JSON: {'code': 404, 'message': 'Курьер с идентификатором 9999999 не найден'}
+        TEXT: {"code":404,"message":"Курьер с идентификатором 9999999 не найден"}
+    

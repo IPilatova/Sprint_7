@@ -1,0 +1,35 @@
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier
+        METHOD: POST
+        JSON: {"login": "ratmirgorshkov", "password": "d0FKr)+r+x", "firstName": "\u0421\u043e\u0444\u043e\u043d"}
+
+    RESPONSE:
+        STATUS_CODE: 201
+        CONTENT: b'{"ok":true}'
+        JSON: {'ok': True}
+        TEXT: {"ok":true}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier/login
+        METHOD: POST
+        JSON: {"login": "ratmirgorshkov", "password": "d0FKr)+r+x"}
+
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"id":606103}'
+        JSON: {'id': 606103}
+        TEXT: {"id":606103}
+    
+
+    REQUEST:
+        URL: https://qa-scooter.praktikum-services.ru/api/v1/courier/606103
+        METHOD: DELETE
+    
+    RESPONSE:
+        STATUS_CODE: 200
+        CONTENT: b'{"ok":true}'
+        JSON: {'ok': True}
+        TEXT: {"ok":true}
+    
